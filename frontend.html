@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Intelligent Campus Information System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { background: #283593; color: #fff; padding: 20px; text-align: center; }
+    nav { background: #3949ab; color: #fff; padding: 10px; display: flex; justify-content: space-around; }
+    nav a { color: white; text-decoration: none; margin: 0 15px; }
+    section { margin: 30px; }
+    .chatbot-container { max-width: 400px; margin: auto; background: #e3eafc; border-radius: 10px; padding: 20px; }
+    .info-box { background: #f5f5f5; border-radius: 4px; padding: 16px; margin: 16px 0; }
+    footer { background: #283593; color: #fff; text-align: center; margin-top: 30px; padding: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Intelligent Campus Information System</h1>
+    <p>Your AI Assistant for Campus Queries & Services</p>
+  </header>
+  <nav>
+    <a href="#academic">Academic</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#events">Events</a>
+    <a href="#support">Support</a>
+  </nav>
+  <section class="chatbot-container">
+    <h2>Ask the Campus Chatbot</h2>
+    <input type="text" placeholder="Type your question here..." style="width:90%; padding:8px;" />
+    <button style="padding:8px;">Ask</button>
+    <div id="chat-response" class="info-box">Welcome! How can I assist you today?</div>
+  </section>
+  <section id="academic">
+    <h2>Academic Information</h2>
+    <div class="info-box">
+      <ul>
+        <li>View class schedules</li>
+        <li>Check exam timetables</li>
+        <li>Course recommendations</li>
+      </ul>
+    </div>
+  </section>
+  <section id="facilities">
+    <h2>Facilities</h2>
+    <div class="info-box">
+      <ul>
+        <li>Library hours and book search</li>
+        <li>Dining services menu & timings</li>
+        <li>Gym, sports ground timings</li>
+      </ul>
+    </div>
+  </section>
+  <section id="events">
+    <h2>Campus Events</h2>
+    <div class="info-box">
+      <ul>
+        <li>Upcoming fests and workshops</li>
+        <li>Placement updates</li>
+        <li>Mental health sessions</li>
+      </ul>
+    </div>
+  </section>
+  <section id="support">
+    <h2>Student Support</h2>
+    <div class="info-box">
+      <ul>
+        <li>Administrative forms & deadlines</li>
+        <li>Contact campus help desk</li>
+        <li>Career and personal guidance</li>
+      </ul>
+    </div>
+  </section>
+  <footer>
+    &copy; 2025 Intelligent Campus Information System. All rights reserved.
+  </footer>
+</body>
+</html>
